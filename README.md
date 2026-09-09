@@ -67,7 +67,26 @@
 
 ---
 
-## 🚀 Featured Projects
+
+
+### 🚀 Featured Projects
+
+### 💼 Giglance - Freelance Marketplace Platform
+
+🔗 Live Demo: https://giglence.vercel.app/  
+🔗 Frontend: https://github.com/rknayem4/giglence-client  
+🔗 Backend: https://github.com/rknayem4/giglence-server
+
+- Modern freelance marketplace connecting clients and freelancers
+- Clients can post projects and hire talented freelancers
+- Freelancer project browsing and collaboration features
+- Secure Authentication & Authorization
+- Project & User Management System
+- Responsive and modern user interface
+
+**Tech:** React, Next.js, Node.js, Express.js, MongoDB, Firebase
+
+---
 
 ### 🚗 Rentify - Car Rental Platform
 
